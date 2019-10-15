@@ -4,6 +4,12 @@ The Get-Domain-MailInfo tool was created to help document, visualize (pending [I
 
 In this Wiki we can share information and lessons learned while improving our protection levels.
 
-We can share pointers to [[E-mail Security Resources]], and how
+We can share pointers to [[E-mail Security Resources]], and how to best take advantage of these resources.
 
-[[Parked domains]] should apply a [[Standard NoMX]] policy. [[Campaign domains]], where you only send campaign related e-mails, should apply the [[Main domain Alias]] policy. In both cases there is little maintenance per domain, this makes it easy to 
+***
+
+## Getting started with e-mail protection:
+* [[Parked domains]] should apply a [[Standard NoMX]] policy.
+* [[Campaign domains]], where you only send campaign related e-mails, should apply the [[Main domain Alias]] policy. 
+
+In both cases there is little maintenance per domain, this makes it easy to acquire new domains and keep them secure over time.
