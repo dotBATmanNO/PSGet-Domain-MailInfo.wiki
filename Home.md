@@ -1,6 +1,6 @@
 # Welcome to the PS-Get-Domain-MailInfo wiki!
 
-The Get-Domain-MailInfo tool was created to help document, visualize (pending [Issue #5](https://github.com/dotBATmanNO/PSGet-Domain-MailInfo/issues/5)), and gradually improve the level of e-mail security for the internet domains you are responsible for.
+The Get-Domain-MailInfo tool was created to help document, visualize, and gradually improve the level of e-mail security for the internet domains you are responsible for.
 
 In this Wiki we can share information and lessons learned while improving our protection levels.
 
